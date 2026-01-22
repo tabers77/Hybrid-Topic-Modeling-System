@@ -1,0 +1,7 @@
+-- Sample SQL query template
+-- Replace with your actual database and table names
+SELECT *
+FROM your_database.your_schema.safety_notifications
+WHERE notification_type = 'SN'
+AND creation_date > '2024-01-01' 
+AND detailed_description IS NOT NULL

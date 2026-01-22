@@ -1,0 +1,4 @@
+[flake8]
+exclude = .git,__pycache__,safety_venv,.pytest_cache, __pycache__/, .idea/, ../.idea/, debugger.py, pandas_profiling_reports
+max-line-length = 120
+extend-ignore = E203, W503
